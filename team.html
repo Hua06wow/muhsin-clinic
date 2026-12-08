@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>專業團隊｜牧心心理治療所 Muhsin Clinic</title>
+  <meta name="description" content="認識牧心心理治療所 4 位國家認證臨床心理師：公開學經歷、CBT／ACT 實證取向與適合對應個性的個案特質，依專長即時篩選找到合適的陪伴者。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="牧心心理治療所 首頁">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="7" fill="#355070"/>
+          <circle cx="18" cy="18" r="10.5" stroke="#EBF0F5" stroke-width="1.5"/>
+          <path d="M18 8.5L21 17.5L18 27.5L15 17.5L18 8.5Z" fill="#D4A359"/>
+          <circle cx="18" cy="18" r="2" fill="#263B54"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">牧心心理治療所</span>
+          <span class="brand-sub">Muhsin Clinic</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="開啟主選單"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">首頁</a></li>
+          <li><a class="nav-link" href="./team.html" aria-current="page">專業團隊</a></li>
+          <li><a class="nav-link" href="./services.html">服務項目</a></li>
+          <li><a class="nav-link" href="./contact.html">聯絡方式</a></li>
+        </ul>
+        <a class="btn btn-accent nav-cta" href="./contact.html">預約初談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: 頁面標頭與專業認證說明 -->
+    <section id="team-hero" class="page-header page-header--narrow">
+      <div class="container">
+        <div class="page-header-content">
+          <span class="section-eyebrow">國家認證臨床心理師・實證取向臨床督導</span>
+          <h1>認識牧心專業團隊</h1>
+          <p class="section-lead">
+            牧心全體成員皆具中華民國臨床心理師國家執照，並持續接受 CBT、ACT 與結構化心理衡鑑之實證督導訓練。除了學經歷與取向，我們特別列出每位心理師「適合對應個性的個案」，協助你與家人直覺找到最合拍的對話夥伴。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 & 3: 專長篩選器 ＋ 4 位臨床心理師卡片清單 -->
+    <section id="team-directory" class="section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-bar" role="group" aria-label="依專長篩選臨床心理師">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+            <button type="button" class="filter-btn" data-filter="career" aria-pressed="false">畢業生涯轉銜</button>
+            <button type="button" class="filter-btn" data-filter="emotion" aria-pressed="false">情緒與壓力調適</button>
+            <button type="button" class="filter-btn" data-filter="assessment" aria-pressed="false">結構化心理評估</button>
+            <button type="button" class="filter-btn" data-filter="parent" aria-pressed="false">家長親職諮詢</button>
+          </div>
+          <p id="team-count" class="filter-count" aria-live="polite">
+            目前符合：<strong>4</strong> 位臨床心理師
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- 心理師 01 -->
+          <article class="team-card" data-tags="career assessment">
+            <figure class="team-card-media">
+              <img
+                src="./img/psychologist-01.jpg"
+                alt="林致遠臨床心理師形象照，配戴細框眼鏡、身著深灰藍休閒西裝於自然光諮商室微笑"
+                width="960"
+                height="720"
+              >
+            </figure>
+            <div class="team-card-body">
+              <div>
+                <div class="team-name-row">
+                  <h2 class="team-name">林致遠 臨床心理師</h2>
+                  <span class="badge">所長</span>
+                </div>
+                <p class="team-license">心理字第 001842 號（範例佔位）</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">學經歷摘要</span>
+                <ul class="team-edu-list">
+                  <li>國立政治大學心理學研究所 臨床心理學組碩士</li>
+                  <li>曾任醫學中心精神醫學部臨床心理師、國立大學諮商中心兼任心理師</li>
+                  <li>專注於青壯年結構化評估與生涯決策壓力介入逾 8 年</li>
+                </ul>
+              </div>
+
+              <div>
+                <span class="team-meta-label">實證治療取向</span>
+                <p class="section-lead">CBT 認知行為治療、生涯建構訪談、結構化心理衡鑑</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">專長領域</span>
+                <ul class="tag-list">
+                  <li class="badge">畢業生涯轉銜</li>
+                  <li class="badge">結構化心理評估</li>
+                </ul>
+              </div>
+
+              <div class="team-fit-box">
+                <span class="team-meta-label">適合對應個性的個案</span>
+                適合習慣理性分析、腦中常反覆推演最壞結果、想把模糊焦慮拆解成清楚架構與具體行動步驟的高中／大學生。
+              </div>
+
+              <blockquote class="team-quote">
+                「焦慮通常不是因為你能力不足，而是選項還沒被清楚整理。我們一起把腦中打結的線頭一條條梳開。」
+              </blockquote>
+
+              <div class="team-card-action">
+                <a class="btn btn-primary btn-block" href="./contact.html?service=assessment">預約結構化初談評估</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 心理師 02 -->
+          <article class="team-card" data-tags="career emotion">
+            <figure class="team-card-media">
+              <img
+                src="./img/psychologist-02.jpg"
+                alt="陳語晴臨床心理師形象照，穿著燕麥色襯衫與淺米色針織罩衫於窗邊自然光中溫和微笑"
+                width="960"
+                height="720"
+              >
+            </figure>
+            <div class="team-card-body">
+              <div>
+                <div class="team-name-row">
+                  <h2 class="team-name">陳語晴 臨床心理師</h2>
+                </div>
+                <p class="team-license">心理字第 002315 號（範例佔位）</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">學經歷摘要</span>
+                <ul class="team-edu-list">
+                  <li>國立臺灣大學心理學研究所 臨床心理學組碩士</li>
+                  <li>曾任大專院校學生輔導中心專任臨床心理師</li>
+                  <li>擅長陪伴大學生處理同儕比較、完美主義與自我價值探索</li>
+                </ul>
+              </div>
+
+              <div>
+                <span class="team-meta-label">實證治療取向</span>
+                <p class="section-lead">ACT 接納與承諾治療、價值觀澄清與生涯敘事</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">專長領域</span>
+                <ul class="tag-list">
+                  <li class="badge">畢業生涯轉銜</li>
+                  <li class="badge">情緒與壓力調適</li>
+                </ul>
+              </div>
+
+              <div class="team-fit-box">
+                <span class="team-meta-label">適合對應個性的個案</span>
+                適合平時習慣報喜不報憂、對自己要求很高、容易因同儕比較而自責，需要溫和且不被催促步調的同學。
+              </div>
+
+              <blockquote class="team-quote">
+                「你不需要等所有不安都消失才能出發；學會帶著緊張，依然朝自己重視的方向前行，就是很棒的力量。」
+              </blockquote>
+
+              <div class="team-card-action">
+                <a class="btn btn-primary btn-block" href="./contact.html?service=individual">預約個人生涯／情緒諮商</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 心理師 03 -->
+          <article class="team-card" data-tags="assessment emotion">
+            <figure class="team-card-media">
+              <img
+                src="./img/psychologist-03.jpg"
+                alt="許家豪臨床心理師形象照，身著淺灰藍襯衫立於木質書櫃與柔和日光前穩重微笑"
+                width="960"
+                height="720"
+              >
+            </figure>
+            <div class="team-card-body">
+              <div>
+                <div class="team-name-row">
+                  <h2 class="team-name">許家豪 臨床心理師</h2>
+                </div>
+                <p class="team-license">心理字第 001629 號（範例佔位）</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">學經歷摘要</span>
+                <ul class="team-edu-list">
+                  <li>輔仁大學臨床心理學研究所碩士</li>
+                  <li>曾任區域教學醫院身心科臨床心理師、睡眠與壓力門診評估團隊</li>
+                  <li>專精壓力身心反應評估、拖延行為調整與睡眠衛生建立</li>
+                </ul>
+              </div>
+
+              <div>
+                <span class="team-meta-label">實證治療取向</span>
+                <p class="section-lead">CBT 認知行為治療、結構化臨床評估、行為活化與壓力調節</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">專長領域</span>
+                <ul class="tag-list">
+                  <li class="badge">結構化心理評估</li>
+                  <li class="badge">情緒與壓力調適</li>
+                </ul>
+              </div>
+
+              <div class="team-fit-box">
+                <span class="team-meta-label">適合對應個性的個案</span>
+                適合不太習慣講抽象感受、正面臨備考或求職期失眠／拖延／疲憊，偏好透過具體練習與可追蹤指標看見改變的個案。
+              </div>
+
+              <blockquote class="team-quote">
+                「當大腦長期處在高壓警戒，失眠與逃避其實是在保護你。讓我們先穩住日常節奏，再一步步恢復掌控感。」
+              </blockquote>
+
+              <div class="team-card-action">
+                <a class="btn btn-primary btn-block" href="./contact.html?service=assessment">預約結構化初談評估</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 心理師 04 -->
+          <article class="team-card" data-tags="parent emotion">
+            <figure class="team-card-media">
+              <img
+                src="./img/psychologist-04.jpg"
+                alt="周安寧臨床心理師形象照，穿著米白針織開襟衫與深藍內搭於溫暖諮商室從容微笑"
+                width="960"
+                height="720"
+              >
+            </figure>
+            <div class="team-card-body">
+              <div>
+                <div class="team-name-row">
+                  <h2 class="team-name">周安寧 臨床心理師</h2>
+                </div>
+                <p class="team-license">心理字第 001194 號（範例佔位）</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">學經歷摘要</span>
+                <ul class="team-edu-list">
+                  <li>國立成功大學行為醫學研究所 臨床心理學組碩士</li>
+                  <li>曾任醫學中心兒童青少年心智科臨床心理師逾 10 年</li>
+                  <li>長期投入高中／大學生家長親職諮詢與親子轉銜溝通工作</li>
+                </ul>
+              </div>
+
+              <div>
+                <span class="team-meta-label">實證治療取向</span>
+                <p class="section-lead">ACT 接納與承諾治療、家庭系統觀點與親職溝通諮詢</p>
+              </div>
+
+              <div>
+                <span class="team-meta-label">專長領域</span>
+                <ul class="tag-list">
+                  <li class="badge">家長親職諮詢</li>
+                  <li class="badge">情緒與壓力調適</li>
+                </ul>
+              </div>
+
+              <div class="team-fit-box">
+                <span class="team-meta-label">適合對應個性的個案</span>
+                適合擔憂孩子升學或畢業狀態卻怕越問越起衝突的家長，以及在家庭期待與個人界線之間感到拉扯的學生。
+              </div>
+
+              <blockquote class="team-quote">
+                「家長的焦慮往往源於深厚的愛。調整陪伴的距離與提問方式，就能讓家重新成為孩子願意停靠的安全基地。」
+              </blockquote>
+
+              <div class="team-card-action">
+                <a class="btn btn-primary btn-block" href="./contact.html?service=parent">預約家長親職諮詢</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 媒合引導區塊 -->
+    <section id="team-guidance" class="section section--tinted">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2>不確定哪位心理師最適合自己嗎？</h2>
+          <p class="section-lead">
+            這非常正常。您可以先填寫極簡預約表單並選擇「尚未確定」，由牧心團隊依您的狀態與期待協助媒合；或先花 2 分鐘完成首頁檢核確認方向。
+          </p>
+          <div class="btn-group btn-group--center">
+            <a class="btn btn-accent" href="./contact.html?service=unsure">由團隊協助媒合預約</a>
+            <a class="btn btn-outline" href="./index.html#self-check">先做 7 題狀況檢核</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">牧心心理治療所 Muhsin Clinic</h2>
+          <p class="footer-muted">合法立案字號：北市衛心字第 000000 號（範例佔位）</p>
+          <p class="footer-muted">
+            以結構化專業評估、實證治療取向與透明流程，陪伴畢業轉銜期學生與家庭走向清晰的自我理解。
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-title">網站導覽</h2>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./index.html#self-check">7 題基礎狀況檢核</a></li>
+            <li><a href="./team.html">專業團隊</a></li>
+            <li><a href="./services.html">服務項目與透明價目</a></li>
+            <li><a href="./contact.html">聯絡方式與預約詢問</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-title">聯絡資訊</h2>
+          <ul class="footer-links">
+            <li>地址：台北市大安區和平東路二段 100 號 5 樓（範例佔位）</li>
+            <li>電話：<a href="tel:+886-2-2700-0000">02-2700-0000（範例）</a></li>
+            <li>時間：週二至週五 13:00–21:00｜週六 09:30–18:00</li>
+            <li>官方 LINE：<a href="https://line.me/R/ti/p/@muhsin-clinic" target="_blank" rel="noopener noreferrer">@muhsin-clinic（範例佔位）</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-emergency" role="note" aria-label="心理健康緊急資源免責聲明">
+        <strong>緊急資源提醒：</strong>本所採全預約制，非 24 小時緊急醫療或急診單位。若您或親友正處於立即自傷、傷人或急性危機狀況，請即刻撥打 24 小時免費專線：<strong>衛福部安心專線 1925（依舊愛我）</strong>、<strong>生命線協談專線 1995</strong> 或 <strong>緊急醫療救護 119</strong>，尋求即時協助。
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 牧心心理治療所 Muhsin Clinic. All rights reserved.</span>
+        <span>純前端靜態網站・不於伺服器儲存任何測驗作答紀錄</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

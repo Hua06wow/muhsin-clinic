@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡方式與預約詢問｜牧心心理治療所 Muhsin Clinic</title>
+  <meta name="description" content="牧心心理治療所個資最小化極簡預約詢問表單、純前端摘要一鍵複製貼至官方 LINE 或 Email 寄出、台北大安區交通指引與預約常見問答 FAQ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="牧心心理治療所 首頁">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="7" fill="#355070"/>
+          <circle cx="18" cy="18" r="10.5" stroke="#EBF0F5" stroke-width="1.5"/>
+          <path d="M18 8.5L21 17.5L18 27.5L15 17.5L18 8.5Z" fill="#D4A359"/>
+          <circle cx="18" cy="18" r="2" fill="#263B54"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">牧心心理治療所</span>
+          <span class="brand-sub">Muhsin Clinic</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="開啟主選單"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主要導覽">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="./index.html">首頁</a></li>
+          <li><a class="nav-link" href="./team.html">專業團隊</a></li>
+          <li><a class="nav-link" href="./services.html">服務項目</a></li>
+          <li><a class="nav-link" href="./contact.html" aria-current="page">聯絡方式</a></li>
+        </ul>
+        <a class="btn btn-accent nav-cta" href="./contact.html">預約初談</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: 頁面標頭 -->
+    <section id="contact-hero" class="page-header page-header--narrow">
+      <div class="container">
+        <div class="page-header-content">
+          <span class="section-eyebrow">1 分鐘極簡預約・個資最小化原則</span>
+          <h1>聯絡我們與預約初談</h1>
+          <p class="section-lead">
+            預約不需要準備長篇大論。填寫以下精簡聯繫項目後，系統將於本機端即時產生預約詢問摘要，讓您一鍵複製貼至牧心官方 LINE，或直接以電子郵件寄出。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 極簡預約表單 ＋ 治療所基本資訊與交通指引 -->
+    <section id="contact-main" class="section">
+      <div class="container contact-layout">
+        <!-- 左側：極簡預約表單 -->
+        <div class="form-card">
+          <h2>線上預約詢問單</h2>
+
+          <aside class="privacy-banner" aria-label="個人資料保護告知">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+            <div>
+              依《個人資料保護法》最小化原則，線上僅蒐集聯繫所需之精簡資料，<strong>無須填寫身分證字號或詳細病史</strong>，完整資料將於實體初談見面時再行填寫。
+            </div>
+          </aside>
+
+          <form id="booking-form" novalidate>
+            <!-- 欄位 1：預約人身分 -->
+            <div class="form-group">
+              <fieldset aria-describedby="err-role">
+                <legend class="form-label">1. 預約人身分 <span class="req-mark" aria-hidden="true">*</span></legend>
+                <div class="choice-group">
+                  <label class="choice-pill">
+                    <input type="radio" name="role" value="學生本人" required>
+                    <span>學生本人</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="radio" name="role" value="家長代為詢問" required>
+                    <span>家長代為詢問</span>
+                  </label>
+                </div>
+              </fieldset>
+              <p id="err-role" class="field-error" role="alert"></p>
+            </div>
+
+            <!-- 欄位 2：稱呼或姓名 -->
+            <div class="form-group">
+              <label class="form-label" for="visitor-name">
+                2. 稱呼或姓名 <span class="req-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="visitor-name"
+                name="visitor-name"
+                class="form-control"
+                placeholder="例如：陳同學、林媽媽或慣用稱呼"
+                autocomplete="name"
+                aria-describedby="err-name"
+                required
+              >
+              <p id="err-name" class="field-error" role="alert"></p>
+            </div>
+
+            <!-- 欄位 3：聯絡電話（必填）與 Email（選填） -->
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label" for="visitor-phone">
+                  3. 聯絡電話 <span class="req-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="visitor-phone"
+                  name="visitor-phone"
+                  class="form-control"
+                  placeholder="例如：0912-345-678"
+                  autocomplete="tel"
+                  aria-describedby="hint-phone err-phone"
+                  required
+                >
+                <p id="hint-phone" class="field-hint">支援台灣手機或市話號碼</p>
+                <p id="err-phone" class="field-error" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="visitor-email">
+                  電子信箱 <span class="opt-mark">（選填）</span>
+                </label>
+                <input
+                  type="email"
+                  id="visitor-email"
+                  name="visitor-email"
+                  class="form-control"
+                  placeholder="name@example.com"
+                  autocomplete="email"
+                  aria-describedby="err-email"
+                >
+                <p id="err-email" class="field-error" role="alert"></p>
+              </div>
+            </div>
+
+            <!-- 欄位 4：詢問的服務項目 -->
+            <div class="form-group">
+              <label class="form-label" for="service-select">
+                4. 詢問的服務項目 <span class="req-mark" aria-hidden="true">*</span>
+              </label>
+              <select
+                id="service-select"
+                name="service"
+                class="form-control"
+                aria-describedby="err-service"
+                required
+              >
+                <option value="">請選擇服務項目</option>
+                <option value="individual">個人生涯／情緒諮商（50 分鐘｜NT$ 2,200）</option>
+                <option value="assessment">結構化初談評估（80 分鐘｜NT$ 3,000）</option>
+                <option value="parent">家長親職諮詢（50 分鐘｜NT$ 2,200）</option>
+                <option value="student">學生專案優惠（50 分鐘｜NT$ 1,800）</option>
+                <option value="mohw">衛福部 15–45 歲青壯世代心理健康支持方案</option>
+                <option value="unsure">尚未確定，希望先由行政人員協助說明</option>
+              </select>
+              <p id="err-service" class="field-error" role="alert"></p>
+            </div>
+
+            <!-- 欄位 5：偏好聯繫／初談時段 -->
+            <div class="form-group">
+              <fieldset aria-describedby="err-time">
+                <legend class="form-label">
+                  5. 偏好聯繫／初談時段 <span class="req-mark" aria-hidden="true">*</span>
+                  <span class="opt-mark">（可複選，至少 1 項）</span>
+                </legend>
+                <div class="choice-group">
+                  <label class="choice-pill">
+                    <input type="checkbox" name="time-slot" value="平日白天">
+                    <span>平日白天</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="time-slot" value="平日晚上">
+                    <span>平日晚上</span>
+                  </label>
+                  <label class="choice-pill">
+                    <input type="checkbox" name="time-slot" value="週六">
+                    <span>週六</span>
+                  </label>
+                </div>
+              </fieldset>
+              <p id="err-time" class="field-error" role="alert"></p>
+            </div>
+
+            <!-- 欄位 6：個資告知與同意 -->
+            <div class="form-group">
+              <label class="consent-box" for="privacy-consent">
+                <input
+                  type="checkbox"
+                  id="privacy-consent"
+                  name="privacy-consent"
+                  aria-describedby="err-consent"
+                  required
+                >
+                <span>
+                  我已閱讀並同意上述資料僅供牧心心理治療所預約聯繫使用，不作其他用途，且不會儲存於本網站伺服器。<span class="req-mark" aria-hidden="true">*</span>
+                </span>
+              </label>
+              <p id="err-consent" class="field-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-block">產生預約詢問摘要</button>
+          </form>
+
+          <!-- 純前端動態渲染之預約詢問摘要確認卡片 -->
+          <div id="booking-summary" class="summary-card" aria-live="polite" hidden>
+            <h3 class="summary-card-title" tabindex="-1">已產生您的預約詢問摘要</h3>
+            <p class="section-lead">
+              本網站不留存您的填寫內容。請點選下方按鈕複製訊息貼上至牧心官方 LINE，或直接開啟郵件軟體寄出：
+            </p>
+            <pre id="summary-text" class="summary-preview"></pre>
+            <div class="btn-group">
+              <button type="button" id="copy-summary-btn" class="btn btn-accent">一鍵複製詢問內容</button>
+              <a id="mailto-summary-link" class="btn btn-primary" href="mailto:service@muhsin-clinic.example">使用信箱直接寄出</a>
+              <a
+                class="btn btn-outline"
+                href="https://line.me/R/ti/p/@muhsin-clinic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >開啟官方 LINE</a>
+            </div>
+            <p id="copy-feedback" class="copy-feedback" role="status" hidden></p>
+          </div>
+        </div>
+
+        <!-- 右側：治療所基本資訊與交通指引 -->
+        <aside id="clinic-info" class="info-card" aria-label="牧心心理治療所聯絡與交通資訊">
+          <figure class="info-card-media">
+            <img
+              src="./img/space-clinic-entrance.jpg"
+              alt="牧心心理治療所門面與接待玄關，沉穩深灰藍建築飾面與大面霧面玻璃兼顧採光與隱私"
+              width="1280"
+              height="720"
+            >
+          </figure>
+          <div class="info-card-body">
+            <h2>牧心心理治療所資訊</h2>
+            <dl class="info-dl">
+              <div class="info-dl-row">
+                <dt>合法立案字號</dt>
+                <dd>北市衛心字第 000000 號（範例佔位）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>治療所地址</dt>
+                <dd>台北市大安區和平東路二段 100 號 5 樓（範例佔位）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>預約諮詢電話</dt>
+                <dd><a href="tel:+886-2-2700-0000">02-2700-0000（範例）</a></dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>電子信箱</dt>
+                <dd><a href="mailto:service@muhsin-clinic.example">service@muhsin-clinic.example</a></dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>服務時間（採全預約制）</dt>
+                <dd>週二至週五 13:00 – 21:00<br>週六 09:30 – 18:00（週日、週一及國定假日公休）</dd>
+              </div>
+            </dl>
+
+            <a
+              class="btn btn-primary btn-block"
+              href="https://line.me/R/ti/p/@muhsin-clinic"
+              target="_blank"
+              rel="noopener noreferrer"
+            >加入官方 LINE 詢問（@muhsin-clinic 範例）</a>
+
+            <div class="transit-box">
+              <h3>交通與停車指引</h3>
+              <ul class="transit-list">
+                <li><strong>捷運：</strong>文湖線「科技大樓站」單一出口步行約 5 分鐘，沿和平東路二段直行即達。</li>
+                <li><strong>公車：</strong>搭乘 15、18、235、278、662、和平幹線至「國北教大實小站」步行約 2 分鐘。</li>
+                <li><strong>停車：</strong>鄰近和平東路二段地下公有停車場及周邊路邊停車格，步行約 3 分鐘。</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 3: 預約與取消改期須知 FAQ（多開手風琴） -->
+    <section id="faq" class="section section--tinted">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="section-eyebrow">預約前必看</span>
+          <h2>預約、保密與取消改期常見問答</h2>
+          <p class="section-lead">
+            將學生與家長最在意的隱私、改期規定與就診權益整理於此，點擊任一問題即可展開詳細說明。
+          </p>
+        </header>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>1. 預約後臨時有事，改期或取消需要提前多久通知？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              <p>
+                為尊重心理師為您保留的專屬時段，若需改期或取消，請於<strong>原定會談時間 24 小時前</strong>透過官方 LINE 或電話通知我們，即可免費調整時段。若於 24 小時內臨時取消或無故缺席，除不可抗力因素（如天災停班課或突發急病）外，本所將依預約規範酌收場地保留費或調整後續預約權益。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>2. 心理治療會留下健保就醫紀錄，或影響未來求職、保險嗎？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p>
+                不會。牧心心理治療所採<strong>自費心理諮商／治療模式，不申報全民健保，也不開立精神科醫療診斷書</strong>，因此不會在健保系統留下就醫紀錄。同時，全體臨床心理師嚴格遵守《心理師法》保密義務，除法律規定之緊急自傷傷人通報或通報責任外，未經本人書面同意絕不向學校、公司或家人揭露會談內容。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>3. 未滿 18 歲的高中生預約心理諮商，需要法定代理人同意嗎？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p>
+                依我國民法與心理治療實務規範，<strong>未滿 18 歲之未成年人</strong>進行心理治療前，原則上需取得法定代理人（父母或監護人）知情同意並簽署同意書；但實際會談細節仍受高度保密保護，心理師會事前與您及家長清楚約定保密與回饋界線。年滿 18 歲之高中生與大學生則可完全自主預約。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>4. 孩子目前還不想來諮商，家長可以先單獨預約諮詢嗎？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" hidden>
+              <p>
+                非常歡迎。許多家長都是在孩子尚未準備好前，先單獨預約「家長親職諮詢（50 分鐘）」。心理師會陪您梳理觀察到的壓力訊號、理解青壯年抗拒求助的心理原因，並討論如何以不造成壓迫的方式開啟對話。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>5. 現場支援哪些付款方式？是否需要一次買多堂課程？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" hidden>
+              <p>
+                現場提供<strong>現金繳費與即時銀行轉帳</strong>（範例配置，實際以現場櫃檯公告為準），並開立正規醫療收據。所有服務均採<strong>單次計費、當次結清</strong>，絕不要求預繳儲值或綁定長期合約。
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+                <span>6. 申請衛福部 15–45 歲青壯世代補助方案，需要準備什麼證件？</span>
+                <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="faq-panel" hidden>
+              <p>
+                請於上方表單選擇「衛福部 15–45 歲青壯世代心理健康支持方案」，我們將於聯繫時為您查詢當期衛生局剩餘名額。來訪當日請攜帶<strong>國民身分證或健保卡</strong>以核對年齡與補助次數資格；另本所酌收之行政費（範例 NT$ 400／次）於現場支付即可。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">牧心心理治療所 Muhsin Clinic</h2>
+          <p class="footer-muted">合法立案字號：北市衛心字第 000000 號（範例佔位）</p>
+          <p class="footer-muted">
+            以結構化專業評估、實證治療取向與透明流程，陪伴畢業轉銜期學生與家庭走向清晰的自我理解。
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-title">網站導覽</h2>
+          <ul class="footer-links">
+            <li><a href="./index.html">首頁</a></li>
+            <li><a href="./index.html#self-check">7 題基礎狀況檢核</a></li>
+            <li><a href="./team.html">專業團隊</a></li>
+            <li><a href="./services.html">服務項目與透明價目</a></li>
+            <li><a href="./contact.html">聯絡方式與預約詢問</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-title">聯絡資訊</h2>
+          <ul class="footer-links">
+            <li>地址：台北市大安區和平東路二段 100 號 5 樓（範例佔位）</li>
+            <li>電話：<a href="tel:+886-2-2700-0000">02-2700-0000（範例）</a></li>
+            <li>時間：週二至週五 13:00–21:00｜週六 09:30–18:00</li>
+            <li>官方 LINE：<a href="https://line.me/R/ti/p/@muhsin-clinic" target="_blank" rel="noopener noreferrer">@muhsin-clinic（範例佔位）</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-emergency" role="note" aria-label="心理健康緊急資源免責聲明">
+        <strong>緊急資源提醒：</strong>本所採全預約制，非 24 小時緊急醫療或急診單位。若您或親友正處於立即自傷、傷人或急性危機狀況，請即刻撥打 24 小時免費專線：<strong>衛福部安心專線 1925（依舊愛我）</strong>、<strong>生命線協談專線 1995</strong> 或 <strong>緊急醫療救護 119</strong>，尋求即時協助。
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 牧心心理治療所 Muhsin Clinic. All rights reserved.</span>
+        <span>純前端靜態網站・不於伺服器儲存任何測驗作答紀錄</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
